@@ -24,7 +24,7 @@ Red, from 90%:
 
 ![Red line at 90% context](images/red.png)
 
-The red picture is a real screenshot. The other two are simulated from it.
+The red picture is a real screenshot. The other two are simulated from it. All three are from version 0.1.0, where context coloured the whole line. Now only the part that is close to its limit changes colour.
 
 ## Install
 
