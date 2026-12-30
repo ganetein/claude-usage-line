@@ -4,7 +4,7 @@ A Claude Code mod that shows one line above the message box:
 
 `Context 15% (151k / 1M) · 5-hour 10% (resets 4:00 AM) · Weekly 7%`
 
-- The line turns yellow when context passes 75% and red at 90%.
+- Each part turns yellow above 75% and red from 90%, on its own, so you can see which one is close.
 - It updates after each reply and every 30 seconds.
 - A new chat shows dashes until its first reply. The limits need a Claude subscription, and come from that chat's own last reply.
 
